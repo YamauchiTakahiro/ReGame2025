@@ -1,0 +1,13 @@
+#pragma once
+
+class Title : public IGameObject
+{
+public:
+	Title();
+	~Title();
+	void Render(RenderContext& rc);
+	void Update();
+
+	SpriteRender m_spriteRender;
+};
+
